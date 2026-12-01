@@ -3,8 +3,8 @@
     {
       "city": "Helsinki, Finland",
       "slug": "helsinki",
-      "time": "2026-12-01 07:59 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 37 km/h. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-01 15:01 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 40 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
