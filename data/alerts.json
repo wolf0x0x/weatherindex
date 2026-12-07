@@ -3,8 +3,8 @@
     {
       "city": "Sydney, Australia",
       "slug": "sydney",
-      "time": "2026-12-06 23:06 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 36 km/h. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-07 02:20 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 37 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
