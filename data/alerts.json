@@ -1,10 +1,19 @@
 {
   "alerts": [
     {
+      "city": "Helsinki, Finland",
+      "slug": "helsinki",
+      "time": "2026-12-11 05:31 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 32 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
+      "source": "open-meteo"
+    },
+    {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-10 09:16 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -11°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-11 05:31 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -14°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
       "source": "open-meteo"
