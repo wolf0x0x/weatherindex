@@ -1,14 +1,4 @@
 {
-  "alerts": [
-    {
-      "city": "Moscow, Russia",
-      "slug": "moscow",
-      "time": "2026-12-12 08:37 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -12°C. Forecast-derived signal, not an official government alert.",
-      "icon": "❄️",
-      "border": "border-blue-500",
-      "source": "7timer"
-    }
-  ],
+  "alerts": [],
   "notice": "Forecast-derived signals only; not official government alerts."
 }
