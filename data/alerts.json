@@ -3,8 +3,8 @@
     {
       "city": "Vancouver, Canada",
       "slug": "vancouver",
-      "time": "2026-12-15 11:54 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 35 km/h. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-15 13:11 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 31 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
@@ -12,8 +12,8 @@
     {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-15 11:54 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -12°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-15 13:11 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
       "source": "open-meteo"
