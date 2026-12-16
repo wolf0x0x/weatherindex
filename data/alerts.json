@@ -3,8 +3,8 @@
     {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-16 05:42 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -16°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-16 07:53 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -15°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
       "source": "open-meteo"
