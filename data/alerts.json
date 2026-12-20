@@ -3,28 +3,10 @@
     {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-20 11:48 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -14°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-20 17:00 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -15°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
-      "source": "open-meteo"
-    },
-    {
-      "city": "Quebec City, Canada",
-      "slug": "quebec-city",
-      "time": "2026-12-20 11:48 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -12°C. Forecast-derived signal, not an official government alert.",
-      "icon": "❄️",
-      "border": "border-blue-500",
-      "source": "open-meteo"
-    },
-    {
-      "city": "Venice, Italy",
-      "slug": "venice",
-      "time": "2026-12-20 11:48 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 33 km/h. Forecast-derived signal, not an official government alert.",
-      "icon": "💨",
-      "border": "border-red-500",
       "source": "open-meteo"
     }
   ],
