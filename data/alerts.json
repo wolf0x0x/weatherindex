@@ -1,19 +1,28 @@
 {
   "alerts": [
     {
-      "city": "Quebec City, Canada",
-      "slug": "quebec-city",
-      "time": "2026-12-20 04:11 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -11°C. Forecast-derived signal, not an official government alert.",
+      "city": "Anchorage, USA",
+      "slug": "anchorage",
+      "time": "2026-12-20 11:48 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -14°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
       "source": "open-meteo"
     },
     {
-      "city": "Reykjavik, Iceland",
-      "slug": "reykjavik",
-      "time": "2026-12-20 04:11 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 31 km/h. Forecast-derived signal, not an official government alert.",
+      "city": "Quebec City, Canada",
+      "slug": "quebec-city",
+      "time": "2026-12-20 11:48 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -12°C. Forecast-derived signal, not an official government alert.",
+      "icon": "❄️",
+      "border": "border-blue-500",
+      "source": "open-meteo"
+    },
+    {
+      "city": "Venice, Italy",
+      "slug": "venice",
+      "time": "2026-12-20 11:48 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 33 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
