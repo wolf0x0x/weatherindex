@@ -1,12 +1,30 @@
 {
   "alerts": [
     {
+      "city": "Auckland, New Zealand",
+      "slug": "auckland",
+      "time": "2026-12-20 20:29 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 35 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
+      "source": "open-meteo"
+    },
+    {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-20 17:00 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -15°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-20 20:29 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -17°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
+      "source": "open-meteo"
+    },
+    {
+      "city": "Reykjavik, Iceland",
+      "slug": "reykjavik",
+      "time": "2026-12-20 20:29 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 32 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
       "source": "open-meteo"
     }
   ],
