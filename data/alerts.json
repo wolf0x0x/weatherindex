@@ -3,11 +3,20 @@
     {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-22 05:59 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-22 13:51 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -11°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
-      "source": "7timer"
+      "source": "open-meteo"
+    },
+    {
+      "city": "Calgary, Canada",
+      "slug": "calgary",
+      "time": "2026-12-22 13:51 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -15°C. Forecast-derived signal, not an official government alert.",
+      "icon": "❄️",
+      "border": "border-blue-500",
+      "source": "open-meteo"
     }
   ],
   "notice": "Forecast-derived signals only; not official government alerts."
