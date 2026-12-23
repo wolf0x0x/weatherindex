@@ -3,11 +3,11 @@
     {
       "city": "Calgary, Canada",
       "slug": "calgary",
-      "time": "2026-12-23 09:41 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -12°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-23 18:49 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -17°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
-      "source": "open-meteo"
+      "source": "7timer"
     }
   ],
   "notice": "Forecast-derived signals only; not official government alerts."
