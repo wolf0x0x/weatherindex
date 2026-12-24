@@ -1,10 +1,19 @@
 {
   "alerts": [
     {
-      "city": "Amsterdam, Netherlands",
-      "slug": "amsterdam",
-      "time": "2026-12-24 01:16 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 33 km/h. Forecast-derived signal, not an official government alert.",
+      "city": "New York, USA",
+      "slug": "new-york",
+      "time": "2026-12-24 09:58 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 40 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
+      "source": "open-meteo"
+    },
+    {
+      "city": "Chicago, USA",
+      "slug": "chicago",
+      "time": "2026-12-24 09:58 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 38 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
