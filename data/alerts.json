@@ -3,19 +3,19 @@
     {
       "city": "Sydney, Australia",
       "slug": "sydney",
-      "time": "2026-12-25 01:08 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 36 km/h. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-25 10:00 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 35 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
     },
     {
-      "city": "Reykjavik, Iceland",
-      "slug": "reykjavik",
-      "time": "2026-12-25 01:08 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 46 km/h. Forecast-derived signal, not an official government alert.",
-      "icon": "💨",
-      "border": "border-red-500",
+      "city": "Anchorage, USA",
+      "slug": "anchorage",
+      "time": "2026-12-25 10:00 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -11°C. Forecast-derived signal, not an official government alert.",
+      "icon": "❄️",
+      "border": "border-blue-500",
       "source": "open-meteo"
     }
   ],
