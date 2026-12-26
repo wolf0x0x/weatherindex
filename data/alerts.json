@@ -1,4 +1,32 @@
 {
-  "alerts": [],
+  "alerts": [
+    {
+      "city": "Seoul, South Korea",
+      "slug": "seoul",
+      "time": "2026-12-26 17:30 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -11°C. Forecast-derived signal, not an official government alert.",
+      "icon": "❄️",
+      "border": "border-blue-500",
+      "source": "open-meteo"
+    },
+    {
+      "city": "Amsterdam, Netherlands",
+      "slug": "amsterdam",
+      "time": "2026-12-26 17:30 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 32 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
+      "source": "open-meteo"
+    },
+    {
+      "city": "Helsinki, Finland",
+      "slug": "helsinki",
+      "time": "2026-12-26 17:30 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 31 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
+      "source": "open-meteo"
+    }
+  ],
   "notice": "Forecast-derived signals only; not official government alerts."
 }
