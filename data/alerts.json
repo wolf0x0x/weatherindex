@@ -1,9 +1,9 @@
 {
   "alerts": [
     {
-      "city": "Amsterdam, Netherlands",
-      "slug": "amsterdam",
-      "time": "2026-12-28 00:46 UTC",
+      "city": "Helsinki, Finland",
+      "slug": "helsinki",
+      "time": "2026-12-28 10:59 UTC",
       "text": "High Wind Signal: sustained forecast wind speeds reached 31 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
@@ -12,17 +12,26 @@
     {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-28 00:46 UTC",
+      "time": "2026-12-28 10:59 UTC",
       "text": "Severe Cold Signal: forecast temperature dropped to -15°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
       "source": "open-meteo"
     },
     {
+      "city": "Washington DC, USA",
+      "slug": "washington-dc",
+      "time": "2026-12-28 10:59 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 39 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
+      "source": "open-meteo"
+    },
+    {
       "city": "Reykjavik, Iceland",
       "slug": "reykjavik",
-      "time": "2026-12-28 00:46 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 33 km/h. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-28 10:59 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 43 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
