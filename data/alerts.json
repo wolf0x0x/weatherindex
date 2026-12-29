@@ -1,39 +1,12 @@
 {
   "alerts": [
     {
-      "city": "Melbourne, Australia",
-      "slug": "melbourne",
-      "time": "2026-12-29 06:26 UTC",
-      "text": "Extreme Heat Signal: forecast temperature reached 39°C. Forecast-derived signal, not an official government alert.",
-      "icon": "🌡️",
-      "border": "border-orange-500",
-      "source": "open-meteo"
-    },
-    {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-29 06:26 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -18°C. Forecast-derived signal, not an official government alert.",
+      "time": "2026-12-29 17:01 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -17°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
-      "source": "open-meteo"
-    },
-    {
-      "city": "Montreal, Canada",
-      "slug": "montreal",
-      "time": "2026-12-29 06:26 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 35 km/h. Forecast-derived signal, not an official government alert.",
-      "icon": "💨",
-      "border": "border-red-500",
-      "source": "open-meteo"
-    },
-    {
-      "city": "Quebec City, Canada",
-      "slug": "quebec-city",
-      "time": "2026-12-29 06:26 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 44 km/h. Forecast-derived signal, not an official government alert.",
-      "icon": "💨",
-      "border": "border-red-500",
       "source": "open-meteo"
     }
   ],
