@@ -1,21 +1,21 @@
 {
   "alerts": [
     {
-      "city": "Anchorage, USA",
-      "slug": "anchorage",
-      "time": "2027-01-01 05:54 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
+      "city": "Quebec City, Canada",
+      "slug": "quebec-city",
+      "time": "2027-01-01 14:43 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -12°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
       "source": "open-meteo"
     },
     {
-      "city": "Quebec City, Canada",
-      "slug": "quebec-city",
-      "time": "2027-01-01 05:54 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
-      "icon": "❄️",
-      "border": "border-blue-500",
+      "city": "Lyon, France",
+      "slug": "lyon",
+      "time": "2027-01-01 14:43 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 35 km/h. Forecast-derived signal, not an official government alert.",
+      "icon": "💨",
+      "border": "border-red-500",
       "source": "open-meteo"
     }
   ],
