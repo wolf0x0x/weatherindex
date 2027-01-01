@@ -3,8 +3,8 @@
     {
       "city": "Munich, Germany",
       "slug": "munich",
-      "time": "2027-01-01 21:38 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 32 km/h. Forecast-derived signal, not an official government alert.",
+      "time": "2027-01-01 22:33 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 35 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
       "source": "open-meteo"
@@ -12,10 +12,19 @@
     {
       "city": "Zurich, Switzerland",
       "slug": "zurich",
-      "time": "2027-01-01 21:38 UTC",
-      "text": "High Wind Signal: sustained forecast wind speeds reached 35 km/h. Forecast-derived signal, not an official government alert.",
+      "time": "2027-01-01 22:33 UTC",
+      "text": "High Wind Signal: sustained forecast wind speeds reached 34 km/h. Forecast-derived signal, not an official government alert.",
       "icon": "💨",
       "border": "border-red-500",
+      "source": "open-meteo"
+    },
+    {
+      "city": "Quebec City, Canada",
+      "slug": "quebec-city",
+      "time": "2027-01-01 22:33 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -11°C. Forecast-derived signal, not an official government alert.",
+      "icon": "❄️",
+      "border": "border-blue-500",
       "source": "open-meteo"
     }
   ],
