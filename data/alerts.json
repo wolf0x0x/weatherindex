@@ -1,27 +1,18 @@
 {
   "alerts": [
     {
-      "city": "Beijing, China",
-      "slug": "beijing",
-      "time": "2026-12-31 22:54 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
-      "icon": "❄️",
-      "border": "border-blue-500",
-      "source": "open-meteo"
-    },
-    {
-      "city": "Seoul, South Korea",
-      "slug": "seoul",
-      "time": "2026-12-31 22:54 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
-      "icon": "❄️",
-      "border": "border-blue-500",
-      "source": "open-meteo"
-    },
-    {
       "city": "Anchorage, USA",
       "slug": "anchorage",
-      "time": "2026-12-31 22:54 UTC",
+      "time": "2027-01-01 05:54 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
+      "icon": "❄️",
+      "border": "border-blue-500",
+      "source": "open-meteo"
+    },
+    {
+      "city": "Quebec City, Canada",
+      "slug": "quebec-city",
+      "time": "2027-01-01 05:54 UTC",
       "text": "Severe Cold Signal: forecast temperature dropped to -13°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
