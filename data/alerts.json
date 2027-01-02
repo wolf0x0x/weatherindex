@@ -3,8 +3,8 @@
     {
       "city": "Quebec City, Canada",
       "slug": "quebec-city",
-      "time": "2027-01-02 05:24 UTC",
-      "text": "Severe Cold Signal: forecast temperature dropped to -16°C. Forecast-derived signal, not an official government alert.",
+      "time": "2027-01-02 13:16 UTC",
+      "text": "Severe Cold Signal: forecast temperature dropped to -14°C. Forecast-derived signal, not an official government alert.",
       "icon": "❄️",
       "border": "border-blue-500",
       "source": "open-meteo"
